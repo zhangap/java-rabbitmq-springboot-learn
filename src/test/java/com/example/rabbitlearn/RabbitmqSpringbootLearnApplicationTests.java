@@ -1,4 +1,4 @@
-package com.example.rabbitlearn.rabbitmqspringbootlearn;
+package com.example.rabbitlearn;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

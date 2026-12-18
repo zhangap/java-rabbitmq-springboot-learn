@@ -1,5 +1,6 @@
-package com.example.rabbitlearn.rabbitmqspringbootlearn.config;
+package com.example.rabbitlearn.config;
 
+import com.example.rabbitlearn.model.OrderEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.amqp.core.*;
@@ -127,7 +128,7 @@ public class RabbitConfig {
     }
 
     /**
-     * 把 {@link com.example.rabbitlearn.rabbitmqspringbootlearn.model.OrderEvent} 转成 JSON。
+     * 把 {@link OrderEvent} 转成 JSON。
      * Boot 4 使用 Jackson 3，对应的是 {@link JacksonJsonMessageConverter}，不是旧的 Jackson2 转换器。
      */
     @Bean

@@ -1,7 +1,7 @@
-package com.example.rabbitlearn.rabbitmqspringbootlearn.web;
+package com.example.rabbitlearn.web;
 
-import com.example.rabbitlearn.rabbitmqspringbootlearn.model.OrderEvent;
-import com.example.rabbitlearn.rabbitmqspringbootlearn.service.OrderService;
+import com.example.rabbitlearn.model.OrderEvent;
+import com.example.rabbitlearn.service.OrderService;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;

@@ -1,4 +1,4 @@
-package com.example.rabbitlearn.rabbitmqspringbootlearn.model;
+package com.example.rabbitlearn.model;
 
 /**
  * 在消息里传递的订单事件。

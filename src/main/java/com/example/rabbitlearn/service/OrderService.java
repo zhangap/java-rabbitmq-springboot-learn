@@ -1,8 +1,8 @@
-package com.example.rabbitlearn.rabbitmqspringbootlearn.service;
+package com.example.rabbitlearn.service;
 
 
-import com.example.rabbitlearn.rabbitmqspringbootlearn.config.RabbitConfig;
-import com.example.rabbitlearn.rabbitmqspringbootlearn.model.OrderEvent;
+import com.example.rabbitlearn.config.RabbitConfig;
+import com.example.rabbitlearn.model.OrderEvent;
 import org.springframework.amqp.rabbit.connection.CorrelationData;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
 import org.springframework.stereotype.Service;

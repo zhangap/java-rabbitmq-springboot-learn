@@ -1,7 +1,7 @@
-package com.example.rabbitlearn.rabbitmqspringbootlearn.consumer;
+package com.example.rabbitlearn.consumer;
 
-import com.example.rabbitlearn.rabbitmqspringbootlearn.config.RabbitConfig;
-import com.example.rabbitlearn.rabbitmqspringbootlearn.model.OrderEvent;
+import com.example.rabbitlearn.config.RabbitConfig;
+import com.example.rabbitlearn.model.OrderEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.amqp.rabbit.annotation.RabbitListener;
